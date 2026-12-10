@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e25">
+  <meta name="description" content="Una carta de Navidad llena de deseos, ilusión y magia para toda la familia.">
+  <title>Nuestra Carta de Navidad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="gifts.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="snow-layer" id="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#inicio" aria-label="Nuestra Carta de Navidad, inicio"><span class="brand-star">✳</span> CASA <span>DE</span> NAVIDAD</a>
+    <div class="top-actions">
+      <div class="countdown"><span class="countdown-spark">✦</span><span id="countdown">La magia está cerca</span></div>
+      <button class="icon-toggle" id="snow-toggle" type="button" aria-pressed="true" aria-label="Desactivar nieve" title="Activar o desactivar nieve">❄ <span class="toggle-label">Nieve</span></button>
+      <button class="icon-toggle sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Activar sonido ambiente" title="Sonido ambiente">♫ <span class="toggle-label">Sonido</span></button>
+    </div>
+  </header>
+  <div class="bulb-garland" aria-hidden="true"><div class="wire"></div><span class="bulb red"></span><span class="bulb gold"></span><span class="bulb green"></span><span class="bulb blue"></span><span class="bulb red"></span><span class="bulb gold"></span><span class="bulb green"></span><span class="bulb blue"></span><span class="bulb red"></span><span class="bulb gold"></span><span class="bulb green"></span><span class="bulb blue"></span><span class="bulb red"></span><span class="bulb gold"></span><span class="bulb green"></span><span class="bulb blue"></span></div>
+
+  <main>
+    <section class="view hero-view active" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> DICIEMBRE · EN FAMILIA · CON MUCHA MAGIA</p>
+        <h1 id="hero-title">Nuestra carta<br>de <em>Navidad.</em></h1>
+        <p class="hero-lede">Los deseos de esta Navidad están aquí.<br>Hechos con cariño, guardados con ilusión.</p>
+        <button class="primary-button" id="open-letter" type="button">ABRIR LA CARTA <span>↗</span></button>
+        <p class="handwritten">¡Jo, jo, jo! Hay algo para ti <span>♥</span></p>
+      </div>
+      <div class="hero-art" aria-label="Un árbol de Navidad decorado bajo las estrellas" role="img">
+        <div class="moon"></div><span class="art-star star-one">✦</span><span class="art-star star-two">✧</span><span class="art-star star-three">✦</span>
+        <div class="tree-glow"></div><div class="tree"><div class="tree-top">✦</div><div class="tier tier-one"></div><div class="tier tier-two"></div><div class="tier tier-three"></div><div class="trunk"></div>
+          <i class="ornament o1"></i><i class="ornament o2"></i><i class="ornament o3"></i><i class="ornament o4"></i><i class="ornament o5"></i><i class="ornament o6"></i><i class="ornament o7"></i><i class="ornament o8"></i><i class="ornament o9"></i>
+          <i class="tree-light l1"></i><i class="tree-light l2"></i><i class="tree-light l3"></i><i class="tree-light l4"></i><i class="tree-light l5"></i><i class="tree-light l6"></i>
+        </div>
+        <div class="gift gift-one"><span></span></div><div class="gift gift-two"><span></span></div><div class="gift gift-three"><span></span></div>
+        <div class="snow-hill"></div><div class="art-caption">un pequeño mundo<br>hecho para compartir <span>✦</span></div>
+      </div>
+      <div class="hero-bottom"><span>DESLIZA PARA DESCUBRIR</span><span class="scroll-line"></span><span>01 — 05</span></div>
+    </section>
+
+    <section class="view family-view" id="familiares" aria-labelledby="family-title" hidden>
+      <div class="section-heading"><p class="eyebrow"><span></span> PARA LOS DE SIEMPRE</p><h2 id="family-title">Un regalo pensado<br><em>para cada uno.</em></h2><p>Cinco nombres, mil motivos para celebrar.</p></div>
+      <div class="family-grid" id="family-grid"></div>
+      <div class="cozy-note"><span class="mini-hearth" aria-hidden="true"><i></i><b></b><em></em></span><div><b>Desde el taller de los Reyes</b><span>Los camellos ya están en camino…</span></div><span class="note-flake">❄</span></div>
+      <div class="family-footer"><span>CON TODO NUESTRO CARIÑO</span><span>02 — 05</span></div>
+    </section>
+
+    <section class="view gifts-view" id="regalos" aria-labelledby="gifts-title" hidden>
+      <button class="back-button" id="back-family" type="button"><span>←</span> TODOS LOS DESEOS</button>
+      <div class="gifts-heading"><div class="person-badge" id="person-badge"></div><div><p class="eyebrow"><span></span> UNA CARTA SOLO PARA</p><h2 id="gifts-title">Sus regalos.</h2><p id="gifts-subtitle">Pequeños deseos, mucha ilusión.</p></div><div class="heading-star">✧</div></div>
+      <div class="gift-grid" id="gift-grid"></div>
+      <div class="gifts-footer"><span>UN DESEO SE VUELVE MAGIA CUANDO SE COMPARTE</span><span>03 — 05</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-holly">❧</div><span>Hecho con <b>♥</b> y mucha magia navideña</span><div class="footer-sparkles">✦　·　✧</div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
